@@ -1,0 +1,1 @@
+# Smart-Chat-Application-with-Barcode-QR-Based-User-Interaction-and-Data-Sharing
